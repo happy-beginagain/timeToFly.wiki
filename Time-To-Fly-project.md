@@ -9,7 +9,7 @@
   - 드론 조종
 
 # 프로젝트 컨셉 사진
-  
+  ![ttf](https://user-images.githubusercontent.com/68415361/87758471-7a669d80-c847-11ea-9e5a-60f23bf44ae1.png)
 
 # 프로젝트 진행 
   ## 드론 준비
