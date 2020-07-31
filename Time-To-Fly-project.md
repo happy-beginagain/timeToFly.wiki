@@ -15,7 +15,8 @@
   ## 드론 준비
   [드론 만들기](http://www.yes24.com/Product/Goods/31867892?scode=032&OzSrank=1)
   "시작하는 드로너를 위한 아두이노 드론 마스터 북" 이라는 책을 따라해가며 드론을 만들었습니다.
- 
+  ![Screenshot from 2020-07-31 10-07-45](https://user-images.githubusercontent.com/68415361/88989089-c02a6800-d315-11ea-9c96-c2c32b19544e.png)
+
   ## 드론 시험 비행 (video)
   
   ## 카메라 준비
